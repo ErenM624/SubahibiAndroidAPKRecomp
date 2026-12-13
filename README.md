@@ -1,5 +1,5 @@
 # SubahibiAndroidAPKRecomp
-An unofficial Android port for Wonderful Everyday ~Diskontinuierliches Dasein~ (Subarashiki Hibi ~Furenzoku Sonzai~)
+An unofficial Android port for Subarashiki Hibi ~Furenzoku Sonzai~ (Wonderful Everyday ~Diskontinuierliches Dasein~)
 
 Only compatible with Full Voice HD Edition for now. (10th and 15th Anniversary Editions coming soon!)
 
