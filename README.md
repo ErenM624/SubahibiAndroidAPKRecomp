@@ -14,5 +14,9 @@ This project does not contain any of the game's original source code; therefore,
 5. When the file picker opens, go to the → Subahibi folder and tap **"Use this folder."**
 6. Tap when "Subahibi" appears on the list.
 
+𝗡𝗢𝗧𝗘𝗦
+
+The fonts in the images look different from those in the original game; don't worry, I plan to fix this soon.
+
 <img width="1599" height="718" alt="WhatsApp Image 2026-12-13 at 11 46 57 PM (1)" src="https://github.com/user-attachments/assets/002a05b1-d748-4f2b-b9da-14baadc8b85e" />
 <img width="1599" height="718" alt="WhatsApp Image 2026-12-13 at 11 46 57 PM (2)" src="https://github.com/user-attachments/assets/eb01a8bc-aae0-4725-9a4b-c2ff1a3e416d" />
