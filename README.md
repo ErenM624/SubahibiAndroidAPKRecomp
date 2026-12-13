@@ -1,7 +1,7 @@
 # SubahibiAndroidAPKRecomp
 An unofficial Android port for Subarashiki Hibi ~Furenzoku Sonzai~ (Wonderful Everyday ~Diskontinuierliches Dasein~)
 
-𝗟𝗘𝗚𝗔𝗟 𝗡𝗢𝗧𝗜𝗖𝗘
+❗ 𝗟𝗘𝗚𝗔𝗟 𝗡𝗢𝗧𝗜𝗖𝗘 ❗
 
 This project does not contain any of the game's original source code; therefore, you are required to own the original game files.
 
