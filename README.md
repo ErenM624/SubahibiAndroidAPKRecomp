@@ -3,7 +3,7 @@ An unofficial Android port for Subarashiki Hibi ~Furenzoku Sonzai~ (Wonderful Ev
 
 ❗ 𝗟𝗘𝗚𝗔𝗟 𝗡𝗢𝗧𝗜𝗖𝗘 ❗
 
-This project does not contain any of the game's original source code; therefore, you are required to own the original game files.
+This project does not contain any of the game's original source code; therefore, you are required to own the original game files. Everything related to the game belongs, without exception, to its owners.
 
 𝗜𝗡𝗦𝗧𝗔𝗟𝗟𝗔𝗧𝗜𝗢𝗡
 1. Create a folder named "Subahibi"
